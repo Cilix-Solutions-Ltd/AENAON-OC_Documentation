@@ -18,11 +18,11 @@ Obtain enriched indicators and contextual intelligence for an approved pilot or 
 
 ## 3. Access and deployment
 
-ENDOSCOPE hosts and operates the service. Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace. Access credentials and endpoint details are supplied through authorised onboarding, separately from this repository.
+ENDOSCOPE hosts and operates the service. Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace. The API base URL and documented endpoints are provided in the guide linked in Section 7. Access credentials and organisation-specific access arrangements are supplied through authorised onboarding.
 
 ## 4. Getting started
 
-Agree the organisation workspace, intelligence needs and permitted inputs with ENDOSCOPE. Obtain scoped API credentials, endpoint details and applicable request/response documentation through onboarding. Confirm the relevant feed coverage and refresh arrangements before designing a consuming workflow; no API calls or schemas are invented here.
+Agree the organisation workspace, intelligence needs and permitted inputs with ENDOSCOPE. Obtain scoped API credentials through onboarding and consult the guide linked in Section 7 for request and response guidance. Confirm the relevant feed coverage and refresh arrangements before designing a consuming workflow; no API calls or schemas are invented here.
 
 ## 5. Inputs and outputs
 
