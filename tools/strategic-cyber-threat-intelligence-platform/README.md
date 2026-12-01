@@ -18,7 +18,7 @@ Review pilot-specific strategic intelligence, relevant adversary/TTP context and
 
 ## 3. Access and deployment
 
-Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace in the ENDOSCOPE-operated service. Endpoint details and credentials are supplied through authorised onboarding. No self-managed deployment is included.
+Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace in the ENDOSCOPE-operated service. The API base URL and documented endpoints are provided in the guide linked in Section 7. Access credentials and organisation-specific access arrangements are supplied through authorised onboarding. No self-managed deployment is included.
 
 ## 4. Getting started
 
