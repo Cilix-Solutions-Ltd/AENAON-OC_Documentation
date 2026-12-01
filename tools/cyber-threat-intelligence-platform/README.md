@@ -35,7 +35,9 @@ Controlled REST/JSON API access. Relevant intelligence may inform the [Risk Asse
 
 ## 7. Documentation and resources
 
-The responsible provider (ENDOSCOPE (ENDO)) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. Request current resources through the provider/project contact route below.
+- [CTIP documentation](./polemairchos-api-keys-cti.md)
+
+The responsible provider (ENDOSCOPE (ENDO)) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. For additional resources and access arrangements, use the provider/project contact route below.
 
 ## 8. Limitations and authorised use
 
