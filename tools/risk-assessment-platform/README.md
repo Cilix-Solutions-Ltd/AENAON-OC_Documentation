@@ -1,48 +1,46 @@
-# Risk Assessment Platform
 
-[Repository home](../../README.md) · [Tool catalogue](../../docs/TOOL_CATALOGUE.md) · [Access and use](../../docs/ACCESS_AND_USE.md)
+# Risk Assessment Platform (RAP)
 
-## 1. Overview
+**Responsible provider:** PRIVACT  
+**Documentation version:** 1.0 (November 2026)
 
-**Provider:** PRIVACT
+## Overview
 
-**Service family:** Threat & Risk Assessment Services
+The Risk Assessment Platform (RAP) provides cybersecurity threat and risk assessment for IT, OT and cyber-physical infrastructures. It allows users to register assets, identify threats and vulnerabilities, assess individual risk scenarios and examine dependencies and potential cascading impacts.
 
-A proprietary platform for threat and risk assessment of offshore-wind digital infrastructures. It uses vulnerability information, threat intelligence, asset relationships and knowledge-graph risk models to examine individual and cascading risks, dependencies, potential consequences and mitigation strategies.
+The platform calculates inherent and residual risk across confidentiality, integrity and availability (CIA), supports the selection of security controls and countermeasures, and generates risk assessment reports.
 
-Technical reference: *AENAON Open Call #1 Technical Annex*, v1.0 (7 August 2026).
+RAP follows the project's D4.14 risk assessment methodology and incorporates NIST CSF, CIS Controls v8 and MITRE D3FEND.
 
-## 2. Potential Open Call use
+## User guide
 
-Assess risk scenarios and propagation across an agreed infrastructure model, prioritise risks and examine mitigation strategies using available asset, exposure and intelligence context.
+[**Open the RAP User Guide (PDF)**](RAP_User_Guide_v2.pdf)
 
-## 3. Access and deployment
+The user guide covers:
 
-PRIVACT hosts and operates the service. Selected beneficiaries receive controlled project-scoped access. Scoped REST API access may be available where agreed. Source-code distribution, self-managed deployment and internal interfaces are not included.
+1. About the platform and its risk assessment methodology
+2. Signing in
+3. Dashboard and risk summaries
+4. Asset registration, management and impact scoring
+5. Asset dependencies and cascading-impact analysis
+6. Creating risk assessments and evaluating scenarios
+7. Security controls and countermeasures
+8. Assessment review and approval
+9. Reports and exports
+10. Threat intelligence and advisory data
+11. Administration, integrations and audit logs
+12. User roles and permissions
 
-## 4. Getting started
+## Access
 
-Agree the assessment purpose, project scope and permitted asset/system model with PRIVACT. Confirm which exposure and intelligence inputs can be supplied and shared. Obtain workspace access and applicable instructions through onboarding. Request a scoped API arrangement only if needed and agreed; no endpoint or installation procedure is supplied here.
+Access to the platform requires a RAP address and user credentials supplied by an authorised administrator. Each organisation operates within its own workspace, with access controlled through assigned user roles.
 
-## 5. Inputs and outputs
+The guide explains how authorised users sign in, manage assets, create assessments and generate reports. Repository access does not itself grant platform access.
 
-- **Inputs:** Asset and system models, potentially xBOMGuard exposure information and relevant CTIP/SCTIP intelligence, subject to agreed access, sharing and compatibility.
-- **Outputs:** Risk scores, prioritisation, risk propagation paths, knowledge-graph models, risk scenarios and reports.
+## Documentation notes
 
-## 6. Interfaces and dependencies
+The user guide is Version 1.0, dated November 2026. Its screenshots use demonstration data from an invented offshore wind farm.
 
-Project-scoped service access and scoped REST API access where agreed. Potential inputs from [xBOMGuard](../xbomguard/README.md), [CTIP](../cyber-threat-intelligence-platform/README.md) and [SCTIP](../strategic-cyber-threat-intelligence-platform/README.md) do not establish live integrations or automated transfers. Knowledge-graph outputs do not grant access to internal interfaces.
+RAP is a risk assessment and decision-support platform. Threat-intelligence and vulnerability integrations are optional and depend on configuration and authorised access.
 
-## 7. Documentation and resources
-
-The responsible provider (PRIVACT) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. Request current resources through the provider/project contact route below.
-
-## 8. Limitations and authorised use
-
-No source-code distribution, self-managed deployment or internal interfaces are included. Agree input permissions and interpret results against the available model and evidence; the catalogue does not promise outcomes or automatic mitigation. Keep confidential infrastructure models and reports in agreed secure channels.
-
-Follow the applicable project, Open Call and provider terms. Repository documentation, hosted service access, API access and downloadable software are separate arrangements. Never commit credentials or sensitive operational information. See [access and use](../../docs/ACCESS_AND_USE.md).
-
-## 9. Support and updates
-
-PRIVACT is responsible for this tool's technical information and approved resources. Use your assigned project onboarding contact or [info@aenaon-project.eu](mailto:info@aenaon-project.eu) for routing to the provider. Provider updates are proposed through [pull requests for CILIX review and approval](../../CONTRIBUTING.md); only authorised CILIX staff merge approved changes.
+Check with the responsible provider before sharing or updating technical and access-related information.
