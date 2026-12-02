@@ -18,7 +18,7 @@ Review pilot-specific strategic intelligence, relevant adversary/TTP context and
 
 ## 3. Access and deployment
 
-Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace in the ENDOSCOPE-operated service. Endpoint details and credentials are supplied through authorised onboarding. No self-managed deployment is included.
+Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace in the ENDOSCOPE-operated service. The API base URL and documented endpoints are provided in the guide linked in Section 7. Access credentials and organisation-specific access arrangements are supplied through authorised onboarding. No self-managed deployment is included.
 
 ## 4. Getting started
 
@@ -35,7 +35,9 @@ Controlled REST/JSON API access to an organisation workspace. Relevant intellige
 
 ## 7. Documentation and resources
 
-The responsible provider (ENDOSCOPE (ENDO)) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. Request current resources through the provider/project contact route below.
+- [SCTIP documentation](./polemairchos-api-keys-scti.md)
+
+The responsible provider (ENDOSCOPE (ENDO)) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. For additional resources and access arrangements, use the provider/project contact route below.
 
 ## 8. Limitations and authorised use
 

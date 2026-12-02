@@ -18,11 +18,11 @@ Obtain enriched indicators and contextual intelligence for an approved pilot or 
 
 ## 3. Access and deployment
 
-ENDOSCOPE hosts and operates the service. Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace. Access credentials and endpoint details are supplied through authorised onboarding, separately from this repository.
+ENDOSCOPE hosts and operates the service. Authorised beneficiaries receive controlled REST/JSON API access to an organisation workspace. The API base URL and documented endpoints are provided in the guide linked in Section 7. Access credentials and organisation-specific access arrangements are supplied through authorised onboarding.
 
 ## 4. Getting started
 
-Agree the organisation workspace, intelligence needs and permitted inputs with ENDOSCOPE. Obtain scoped API credentials, endpoint details and applicable request/response documentation through onboarding. Confirm the relevant feed coverage and refresh arrangements before designing a consuming workflow; no API calls or schemas are invented here.
+Agree the organisation workspace, intelligence needs and permitted inputs with ENDOSCOPE. Obtain scoped API credentials through onboarding and consult the guide linked in Section 7 for request and response guidance. Confirm the relevant feed coverage and refresh arrangements before designing a consuming workflow; no API calls or schemas are invented here.
 
 ## 5. Inputs and outputs
 
@@ -35,7 +35,9 @@ Controlled REST/JSON API access. Relevant intelligence may inform the [Risk Asse
 
 ## 7. Documentation and resources
 
-The responsible provider (ENDOSCOPE (ENDO)) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. Request current resources through the provider/project contact route below.
+- [CTIP documentation](./polemairchos-api-keys-cti.md)
+
+The responsible provider (ENDOSCOPE (ENDO)) supplies approved manuals, access instructions and technical resources where applicable to the authorised activity. For additional resources and access arrangements, use the provider/project contact route below.
 
 ## 8. Limitations and authorised use
 
